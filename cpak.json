@@ -4,7 +4,7 @@
   "name": "Godot Engine",
   "description": "Create 2D and 3D games.",
   "version": "4.7.2",
-  "image": "ghcr.io/containerpak/godot@sha256:1c0f1aa0bb1fa43883cc485d49c5318e4c6ea7042bed17e3da7433f95211bf99",
+  "image": "ghcr.io/containerpak/godot@sha256:53baf34971cfd8a8b96bcc20c175efeb0ad469c9f5259266040204cc0b514e0d",
   "binaries": [
     "/usr/bin/godot"
   ],
